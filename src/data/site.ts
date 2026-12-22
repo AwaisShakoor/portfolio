@@ -151,21 +151,21 @@ export const projects = [
     id: "arcturus",
     index: "02",
     name: "ArcturusPro",
-    kind: "Role-based project management",
+    kind: "Multi-tenant project management",
     summary:
-      "ArcturusPro is a project management system for organizations that run multiple projects. Each organization is a separate tenant, so its projects, dashboards, and records stay in that organization's space. A user's role and assigned projects decide what they can open.",
+      "ArcturusPro is a project management system for organizations that run multiple projects. Each organization is a separate tenant, so its projects, dashboards, and records stay in that organization's space. A user's role and assigned projects decide what they can open, including phase, resource, and budget views.",
     points: [
       {
         title: "Role and tenant access",
-        text: "Organization membership and project scope decide which screens and records a user can open.",
+        text: "A user signs in, then organization membership and assigned projects decide which screens and records open.",
       },
       {
-        title: "Dashboards",
-        text: "React.js and Next.js screens support multi-tenant workflows with reusable components.",
+        title: "Project dashboards",
+        text: "React.js and Next.js screens show project phase distribution, resource allocation, and cumulative budget spend for the projects a user is allowed to see.",
       },
       {
         title: "Authorized live data",
-        text: "REST APIs handle secure sessions, authorization, and the live project data for screens a user is allowed to see.",
+        text: "REST APIs handle secure sessions, authorization, and the live project data behind those screens.",
       },
     ],
     stack: ["React.js", "Next.js", "REST APIs", "RBAC"],

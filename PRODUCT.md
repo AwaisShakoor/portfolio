@@ -34,7 +34,7 @@ Visitors typically arrive from a job application, LinkedIn, GitHub, or a freelan
 - Real contact details taken from the resume: email, phone, LinkedIn, Rawalpindi location.
 - Featured work limited to BidSphere and ArcturusPro unless more projects are added later.
 - No invented testimonials, clients, metrics, or extra project claims.
-- Open decision: final public portfolio URL is not assigned yet.
+- Public portfolio URL: https://portfolio-muhammad-awais.vercel.app/
 
 ## Brand Commitments
 
@@ -45,7 +45,8 @@ Visitors typically arrive from a job application, LinkedIn, GitHub, or a freelan
 ## Evidence on Hand
 
 - Portfolio README at `README.md`
-- Resume: `C:\Users\awais\Downloads\Muhammad_Awais_Resume.pdf`
+- Resume: `public/Muhammad_Awais_Resume.pdf`
+- Portfolio: https://portfolio-muhammad-awais.vercel.app/
 - GitHub: https://github.com/AwaisShakoor
 - BidSphere frontend: https://github.com/AwaisShakoor/Bidsphere-Frontend
 - BidSphere backend: https://github.com/AwaisShakoor/Bidsphere-Backend

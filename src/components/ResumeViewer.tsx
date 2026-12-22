@@ -15,6 +15,32 @@ import { site } from "@/data/site";
 
 const ResumeContext = createContext<{ openResume: () => void } | null>(null);
 
+type ResumeAnnotation = {
+  subtype?: string;
+  url?: string;
+  unsafeUrl?: string;
+  rect?: number[];
+  title?: string;
+};
+
+function resumeHref(url: string | undefined) {
+  if (!url) return null;
+  try {
+    const parsed = new URL(url);
+    if (
+      parsed.protocol === "http:" ||
+      parsed.protocol === "https:" ||
+      parsed.protocol === "mailto:" ||
+      parsed.protocol === "tel:"
+    ) {
+      return parsed.href;
+    }
+  } catch {
+    return null;
+  }
+  return null;
+}
+
 export function useResume() {
   const value = useContext(ResumeContext);
   if (!value) {
@@ -59,20 +85,50 @@ function ResumeDocument({ active }: { active: boolean }) {
           const page = await pdf.getPage(pageNumber);
           if (cancelled) return;
           const base = page.getViewport({ scale: 1 });
-          const scale = (width / base.width) * (window.devicePixelRatio || 1);
-          const viewport = page.getViewport({ scale });
+          const cssScale = width / base.width;
+          const cssViewport = page.getViewport({ scale: cssScale });
+          const renderViewport = page.getViewport({
+            scale: cssScale * (window.devicePixelRatio || 1),
+          });
+          const pageEl = document.createElement("div");
+          pageEl.className = "resume-page";
+          pageEl.style.width = `${width}px`;
+          pageEl.style.height = `${(width / base.width) * base.height}px`;
           const canvas = document.createElement("canvas");
-          canvas.width = viewport.width;
-          canvas.height = viewport.height;
-          canvas.style.width = `${width}px`;
-          canvas.style.height = `${(width / base.width) * base.height}px`;
+          canvas.width = renderViewport.width;
+          canvas.height = renderViewport.height;
           canvas.setAttribute("role", "img");
           canvas.setAttribute("aria-label", `Muhammad Awais resume, page ${pageNumber}`);
           const context = canvas.getContext("2d");
           if (!context) throw new Error("Canvas unavailable");
-          await page.render({ canvas, viewport }).promise;
+          await page.render({ canvas, viewport: renderViewport }).promise;
           if (cancelled) return;
-          host.appendChild(canvas);
+
+          const annotations = (await page.getAnnotations()) as ResumeAnnotation[];
+          for (const annotation of annotations) {
+            const href = resumeHref(annotation.url ?? annotation.unsafeUrl);
+            if (annotation.subtype !== "Link" || !href || !annotation.rect) continue;
+            const [x1, y1] = cssViewport.convertToViewportPoint(annotation.rect[0], annotation.rect[1]);
+            const [x2, y2] = cssViewport.convertToViewportPoint(annotation.rect[2], annotation.rect[3]);
+            const left = Math.min(x1, x2);
+            const top = Math.min(y1, y2);
+            const link = document.createElement("a");
+            link.className = "resume-link";
+            link.href = href;
+            link.style.left = `${(left / cssViewport.width) * 100}%`;
+            link.style.top = `${(top / cssViewport.height) * 100}%`;
+            link.style.width = `${(Math.abs(x2 - x1) / cssViewport.width) * 100}%`;
+            link.style.height = `${(Math.abs(y2 - y1) / cssViewport.height) * 100}%`;
+            link.setAttribute("aria-label", annotation.title || href);
+            if (href.startsWith("http")) {
+              link.target = "_blank";
+              link.rel = "noreferrer";
+            }
+            pageEl.appendChild(link);
+          }
+
+          pageEl.appendChild(canvas);
+          host.appendChild(pageEl);
         }
         if (!cancelled) setStatus("ready");
       } catch (error) {

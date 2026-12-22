@@ -6,7 +6,7 @@ This site showcases skills, experience, and projects, including **BidSphere** an
 
 ## Live Site
 
-Deploy to Vercel and replace this placeholder with the live URL.
+[https://portfolio-muhammad-awais.vercel.app/](https://portfolio-muhammad-awais.vercel.app/)
 
 ## About
 
@@ -42,7 +42,7 @@ Deploy to Vercel and replace this placeholder with the live URL.
 
 - Live: [bidsphere-demo.vercel.app](https://bidsphere-demo.vercel.app)
 
-### ArcturusPro (RBMS)
+### ArcturusPro (Role-Based Management System)
 
 - Live: [arcturuspro.com](https://arcturuspro.com)
 
