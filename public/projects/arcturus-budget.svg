@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-label="ArcturusPro dashboard Cumulative Budget Spend chart">
+  <rect width="1200" height="760" fill="#f3f4f6"/>
+  <rect width="232" height="760" fill="#ffffff"/>
+  <rect x="231" width="1" height="760" fill="#e5e7eb"/>
+  <circle cx="36" cy="40" r="14" fill="#2563eb"/>
+  <text x="58" y="46" fill="#1e3a8a" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700">Arcturus Pro</text>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#4b5563">
+    <rect x="16" y="78" width="200" height="36" rx="8" fill="#eff6ff"/>
+    <text x="32" y="101" fill="#1d4ed8" font-weight="700">Dashboard</text>
+    <text x="32" y="141">My Work</text>
+    <text x="32" y="177">Projects</text>
+    <text x="32" y="213">Resources</text>
+    <text x="32" y="249">Budgets</text>
+  </g>
+
+  <rect x="264" y="28" width="904" height="704" rx="16" fill="#ffffff" stroke="#e5e7eb"/>
+  <text x="292" y="72" fill="#111827" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700">Cumulative Budget Spend: Planned vs Actual</text>
+  <text x="1048" y="72" fill="#065f46" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700">2026</text>
+
+  <rect x="292" y="96" width="200" height="86" rx="12" fill="#f0fdf4"/>
+  <text x="310" y="126" fill="#4b5563" font-family="Segoe UI, Arial, sans-serif" font-size="13">Total budget</text>
+  <text x="310" y="158" fill="#14532d" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700">$1,240,000</text>
+
+  <rect x="508" y="96" width="200" height="86" rx="12" fill="#f0fdf4"/>
+  <text x="526" y="126" fill="#4b5563" font-family="Segoe UI, Arial, sans-serif" font-size="13">Approved spend</text>
+  <text x="526" y="158" fill="#14532d" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700">$812,400</text>
+
+  <rect x="724" y="96" width="200" height="86" rx="12" fill="#f0fdf4"/>
+  <text x="742" y="126" fill="#4b5563" font-family="Segoe UI, Arial, sans-serif" font-size="13">Forecasted variance</text>
+  <text x="742" y="158" fill="#14532d" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700">$96,200</text>
+
+  <rect x="940" y="96" width="200" height="86" rx="12" fill="#f0fdf4"/>
+  <text x="958" y="126" fill="#4b5563" font-family="Segoe UI, Arial, sans-serif" font-size="13">Budget variance</text>
+  <text x="958" y="158" fill="#14532d" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700">7.8%</text>
+
+  <g stroke="#e5e7eb" stroke-dasharray="4 4">
+    <line x1="340" y1="640" x2="1120" y2="640"/>
+    <line x1="340" y1="560" x2="1120" y2="560"/>
+    <line x1="340" y1="480" x2="1120" y2="480"/>
+    <line x1="340" y1="400" x2="1120" y2="400"/>
+    <line x1="340" y1="320" x2="1120" y2="320"/>
+    <line x1="340" y1="240" x2="1120" y2="240"/>
+  </g>
+  <g fill="#9ca3af" font-family="Segoe UI, Arial, sans-serif" font-size="12" text-anchor="end">
+    <text x="330" y="644">$0</text>
+    <text x="330" y="564">$250k</text>
+    <text x="330" y="484">$500k</text>
+    <text x="330" y="404">$750k</text>
+    <text x="330" y="324">$1.0m</text>
+    <text x="330" y="244">$1.25m</text>
+  </g>
+
+  <path d="M360 628 C430 600, 490 560, 540 530 C620 482, 690 430, 760 392 C840 348, 920 310, 1000 286 C1050 272, 1088 262, 1120 256" fill="none" stroke="#14532d" stroke-width="3.5"/>
+  <path d="M360 632 C430 612, 490 580, 540 552 C620 510, 690 462, 760 430 C840 392, 920 360, 1000 338" fill="none" stroke="#22c55e" stroke-width="3.5" stroke-dasharray="8 7"/>
+  <path d="M360 634 C430 616, 490 586, 540 560 C620 522, 690 478, 760 448 C820 422, 870 402, 910 390" fill="none" stroke="#86efac" stroke-width="3.5"/>
+  <line x1="910" y1="230" x2="910" y2="640" stroke="#EF4444" stroke-width="2"/>
+  <rect x="886" y="206" width="48" height="20" rx="3" fill="#EF4444"/>
+  <text x="910" y="220" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="700">TODAY</text>
+
+  <g fill="#6b7280" font-family="Segoe UI, Arial, sans-serif" font-size="13" text-anchor="middle">
+    <text x="360" y="668">Jan 26</text>
+    <text x="470" y="668">Mar 26</text>
+    <text x="580" y="668">May 26</text>
+    <text x="690" y="668">Jul 26</text>
+    <text x="800" y="668">Sep 26</text>
+    <text x="910" y="668">Nov 26</text>
+    <text x="1040" y="668">Dec 26</text>
+  </g>
+  <text x="730" y="700" text-anchor="middle" fill="#374151" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">Month</text>
+
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#374151">
+    <circle cx="430" cy="214" r="6" fill="#14532d"/>
+    <text x="444" y="218">Planned Spend</text>
+    <circle cx="580" cy="214" r="6" fill="#22c55e"/>
+    <text x="594" y="218">Forecasted &amp; Approved Spend</text>
+    <circle cx="820" cy="214" r="6" fill="#86efac"/>
+    <text x="834" y="218">Approved Spend</text>
+  </g>
+</svg>

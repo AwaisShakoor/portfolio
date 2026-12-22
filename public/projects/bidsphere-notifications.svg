@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-label="BidSphere in-app notifications and email alerts">
+  <rect width="1200" height="760" fill="#f7f4ec"/>
+  <rect width="1200" height="72" fill="#ffffff"/>
+  <rect y="71" width="1200" height="1" fill="#e7e1d4"/>
+  <rect x="28" y="18" width="36" height="36" rx="10" fill="#1f7a4d"/>
+  <text x="46" y="42" text-anchor="middle" fill="#ffffff" font-family="Georgia, serif" font-size="18" font-weight="700">B</text>
+  <text x="76" y="42" fill="#14532d" font-family="Georgia, serif" font-size="20" font-weight="700">BidSphere</text>
+  <circle cx="1128" cy="36" r="16" fill="#1f7a4d"/>
+  <text x="1128" y="41" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">3</text>
+
+  <rect x="36" y="100" width="560" height="620" rx="18" fill="#ffffff" stroke="#e7e1d4"/>
+  <text x="60" y="144" fill="#111827" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700">Notifications</text>
+  <text x="470" y="144" fill="#1f7a4d" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">Mark all read</text>
+
+  <rect x="60" y="172" width="512" height="112" rx="12" fill="#ecfdf3"/>
+  <text x="80" y="206" fill="#14532d" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">You were outbid</text>
+  <text x="80" y="232" fill="#374151" font-family="Segoe UI, Arial, sans-serif" font-size="14">Field camera kit is now at $760.</text>
+  <text x="80" y="258" fill="#6b7280" font-family="Segoe UI, Arial, sans-serif" font-size="13">In-app · just now</text>
+
+  <rect x="60" y="300" width="512" height="112" rx="12" fill="#f7f4ec"/>
+  <text x="80" y="334" fill="#14532d" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">Auction won</text>
+  <text x="80" y="360" fill="#374151" font-family="Segoe UI, Arial, sans-serif" font-size="14">Pay for Studio monitor pair within 48 hours.</text>
+  <text x="80" y="386" fill="#6b7280" font-family="Segoe UI, Arial, sans-serif" font-size="13">In-app · 12 min ago</text>
+
+  <rect x="60" y="428" width="512" height="112" rx="12" fill="#f7f4ec"/>
+  <text x="80" y="462" fill="#14532d" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">Payment received</text>
+  <text x="80" y="488" fill="#374151" font-family="Segoe UI, Arial, sans-serif" font-size="14">Buyer paid for Ceramic table lamp. Please ship.</text>
+  <text x="80" y="514" fill="#6b7280" font-family="Segoe UI, Arial, sans-serif" font-size="13">In-app · 1 hr ago</text>
+
+  <rect x="60" y="556" width="512" height="132" rx="12" fill="#f7f4ec"/>
+  <text x="80" y="590" fill="#14532d" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700">Auction approved</text>
+  <text x="80" y="616" fill="#374151" font-family="Segoe UI, Arial, sans-serif" font-size="14">Walnut writing desk is live on the catalog.</text>
+  <text x="80" y="642" fill="#6b7280" font-family="Segoe UI, Arial, sans-serif" font-size="13">In-app · yesterday</text>
+
+  <rect x="620" y="100" width="544" height="620" rx="18" fill="#ffffff" stroke="#e7e1d4"/>
+  <text x="644" y="144" fill="#111827" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700">Email alert</text>
+  <text x="644" y="172" fill="#6b7280" font-family="Segoe UI, Arial, sans-serif" font-size="14">Matching email sent after the auction close.</text>
+  <rect x="644" y="200" width="496" height="480" rx="14" fill="#f7f4ec"/>
+  <text x="668" y="240" fill="#6b7280" font-family="Segoe UI, Arial, sans-serif" font-size="13">From: BidSphere</text>
+  <text x="668" y="266" fill="#6b7280" font-family="Segoe UI, Arial, sans-serif" font-size="13">Subject: You won "Studio monitor pair"</text>
+  <text x="668" y="318" fill="#111827" font-family="Segoe UI, Arial, sans-serif" font-size="16">Dear Amina,</text>
+  <text x="668" y="354" fill="#374151" font-family="Segoe UI, Arial, sans-serif" font-size="15">Congratulations! You won the auction</text>
+  <text x="668" y="378" fill="#374151" font-family="Segoe UI, Arial, sans-serif" font-size="15">for "Studio monitor pair".</text>
+  <text x="668" y="418" fill="#374151" font-family="Segoe UI, Arial, sans-serif" font-size="15">Please complete your payment within</text>
+  <text x="668" y="442" fill="#374151" font-family="Segoe UI, Arial, sans-serif" font-size="15">48 hours to secure your item.</text>
+  <rect x="668" y="478" width="180" height="44" rx="10" fill="#1f7a4d"/>
+  <text x="758" y="506" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">Pay now</text>
+  <text x="668" y="560" fill="#6b7280" font-family="Segoe UI, Arial, sans-serif" font-size="14">Best regards,</text>
+  <text x="668" y="584" fill="#6b7280" font-family="Segoe UI, Arial, sans-serif" font-size="14">The BidSphere Team</text>
+</svg>

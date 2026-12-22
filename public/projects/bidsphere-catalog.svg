@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-label="BidSphere live auction catalog">
+  <rect width="1200" height="760" fill="#f7f4ec"/>
+  <rect width="1200" height="72" fill="#ffffff"/>
+  <rect y="71" width="1200" height="1" fill="#e7e1d4"/>
+  <rect x="28" y="18" width="36" height="36" rx="10" fill="#1f7a4d"/>
+  <text x="46" y="42" text-anchor="middle" fill="#ffffff" font-family="Georgia, serif" font-size="18" font-weight="700">B</text>
+  <text x="76" y="34" fill="#14532d" font-family="Georgia, serif" font-size="20" font-weight="700">BidSphere</text>
+  <text x="76" y="52" fill="#6b7280" font-family="Segoe UI, Arial, sans-serif" font-size="11">MARKETPLACE</text>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#374151">
+    <text x="520" y="42">Live auctions</text>
+    <text x="640" y="42">My bids</text>
+    <text x="730" y="42">Dashboard</text>
+  </g>
+  <circle cx="1128" cy="36" r="16" fill="#ecfdf3"/>
+  <text x="1128" y="41" text-anchor="middle" fill="#1f7a4d" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700">3</text>
+
+  <text x="36" y="118" fill="#14532d" font-family="Georgia, serif" font-size="32">Live auctions</text>
+  <text x="36" y="146" fill="#6b7280" font-family="Segoe UI, Arial, sans-serif" font-size="15">Browse open lots and place a bid before the clock runs out.</text>
+
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <rect x="36" y="176" width="270" height="250" rx="16" fill="#ffffff" stroke="#e7e1d4"/>
+    <rect x="52" y="192" width="238" height="118" rx="12" fill="#e8f5ee"/>
+    <text x="52" y="338" fill="#111827" font-size="16" font-weight="700">Walnut writing desk</text>
+    <text x="52" y="362" fill="#6b7280" font-size="13">Current bid $420</text>
+    <text x="52" y="396" fill="#1f7a4d" font-size="13" font-weight="700">Ends in 2h 14m</text>
+
+    <rect x="322" y="176" width="270" height="250" rx="16" fill="#ffffff" stroke="#e7e1d4"/>
+    <rect x="338" y="192" width="238" height="118" rx="12" fill="#eef2ff"/>
+    <text x="338" y="338" fill="#111827" font-size="16" font-weight="700">Studio monitor pair</text>
+    <text x="338" y="362" fill="#6b7280" font-size="13">Current bid $310</text>
+    <text x="338" y="396" fill="#1f7a4d" font-size="13" font-weight="700">Ends in 5h 02m</text>
+
+    <rect x="608" y="176" width="270" height="250" rx="16" fill="#ffffff" stroke="#e7e1d4"/>
+    <rect x="624" y="192" width="238" height="118" rx="12" fill="#fff7ed"/>
+    <text x="624" y="338" fill="#111827" font-size="16" font-weight="700">Field camera kit</text>
+    <text x="624" y="362" fill="#6b7280" font-size="13">Current bid $760</text>
+    <text x="624" y="396" fill="#1f7a4d" font-size="13" font-weight="700">Ends in 48m</text>
+
+    <rect x="894" y="176" width="270" height="250" rx="16" fill="#ffffff" stroke="#e7e1d4"/>
+    <rect x="910" y="192" width="238" height="118" rx="12" fill="#f0fdf4"/>
+    <text x="910" y="338" fill="#111827" font-size="16" font-weight="700">Ceramic table lamp</text>
+    <text x="910" y="362" fill="#6b7280" font-size="13">Current bid $95</text>
+    <text x="910" y="396" fill="#1f7a4d" font-size="13" font-weight="700">Ends in 1d 3h</text>
+  </g>
+
+  <rect x="36" y="450" width="1128" height="274" rx="16" fill="#ffffff" stroke="#e7e1d4"/>
+  <text x="60" y="490" fill="#111827" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700">Buyer dashboard</text>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="14">
+    <text x="60" y="530" fill="#6b7280">Watching</text>
+    <text x="60" y="556" fill="#111827" font-weight="700">6 lots</text>
+    <text x="260" y="530" fill="#6b7280">Active bids</text>
+    <text x="260" y="556" fill="#111827" font-weight="700">3 lots</text>
+    <text x="460" y="530" fill="#6b7280">Won, unpaid</text>
+    <text x="460" y="556" fill="#111827" font-weight="700">1 lot</text>
+    <rect x="60" y="586" width="1080" height="1" fill="#e7e1d4"/>
+    <text x="60" y="624" fill="#111827">Studio monitor pair</text>
+    <text x="420" y="624" fill="#6b7280">Your bid $310</text>
+    <text x="680" y="624" fill="#1f7a4d" font-weight="700">Leading</text>
+    <text x="60" y="664" fill="#111827">Field camera kit</text>
+    <text x="420" y="664" fill="#6b7280">Your bid $740</text>
+    <text x="680" y="664" fill="#b45309" font-weight="700">Outbid</text>
+    <text x="60" y="704" fill="#111827">Walnut writing desk</text>
+    <text x="420" y="704" fill="#6b7280">Your bid $400</text>
+    <text x="680" y="704" fill="#b45309" font-weight="700">Outbid</text>
+  </g>
+</svg>
