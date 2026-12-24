@@ -28,7 +28,6 @@ function SwapWord({
 export function HeroSummary() {
   const [front, setFront] = useState(0);
   const [back, setBack] = useState(0);
-  const [paused, setPaused] = useState(false);
   const [motionOk, setMotionOk] = useState(false);
 
   useEffect(() => {
@@ -40,14 +39,14 @@ export function HeroSummary() {
   }, []);
 
   useEffect(() => {
-    if (!motionOk || paused) return;
+    if (!motionOk) return;
     const id = window.setInterval(() => {
       if (document.hidden) return;
       setFront((value) => (value + 1) % frontend.length);
       setBack((value) => (value + 1) % backend.length);
     }, 2200);
     return () => window.clearInterval(id);
-  }, [motionOk, paused]);
+  }, [motionOk]);
 
   return (
     <div className="hero-summary">
@@ -71,7 +70,9 @@ export function HeroSummary() {
           {frontend.map((item) => (
             <span
               key={item}
-              className={motionOk && frontend[front] === item ? "is-active" : undefined}
+              className={
+                motionOk && frontend[front] === item ? "is-active" : undefined
+              }
             >
               {item}
             </span>
@@ -81,22 +82,15 @@ export function HeroSummary() {
           {backend.map((item) => (
             <span
               key={item}
-              className={motionOk && backend[back] === item ? "is-active" : undefined}
+              className={
+                motionOk && backend[back] === item ? "is-active" : undefined
+              }
             >
               {item}
             </span>
           ))}
         </span>
       </p>
-      {motionOk ? (
-        <button
-          className="hero-summary-pause"
-          type="button"
-          onClick={() => setPaused((value) => !value)}
-        >
-          {paused ? "Play" : "Pause"}
-        </button>
-      ) : null}
     </div>
   );
 }

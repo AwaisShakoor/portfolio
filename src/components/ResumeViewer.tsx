@@ -51,7 +51,9 @@ export function useResume() {
 
 function ResumeDocument({ active }: { active: boolean }) {
   const hostRef = useRef<HTMLDivElement>(null);
-  const [status, setStatus] = useState<"idle" | "loading" | "ready" | "error">("idle");
+  const [status, setStatus] = useState<"idle" | "loading" | "ready" | "error">(
+    "idle",
+  );
 
   useEffect(() => {
     if (!active) return;
@@ -79,7 +81,10 @@ function ResumeDocument({ active }: { active: boolean }) {
         const pdf = await pdfjs.getDocument({ data: pdfBytes }).promise;
         if (cancelled) return;
 
-        const width = Math.min(860, Math.max(280, (host.clientWidth || window.innerWidth) - 32));
+        const width = Math.min(
+          860,
+          Math.max(280, (host.clientWidth || window.innerWidth) - 32),
+        );
 
         for (let pageNumber = 1; pageNumber <= pdf.numPages; pageNumber += 1) {
           const page = await pdf.getPage(pageNumber);
@@ -98,18 +103,29 @@ function ResumeDocument({ active }: { active: boolean }) {
           canvas.width = renderViewport.width;
           canvas.height = renderViewport.height;
           canvas.setAttribute("role", "img");
-          canvas.setAttribute("aria-label", `Muhammad Awais resume, page ${pageNumber}`);
+          canvas.setAttribute(
+            "aria-label",
+            `Muhammad Awais resume, page ${pageNumber}`,
+          );
           const context = canvas.getContext("2d");
           if (!context) throw new Error("Canvas unavailable");
           await page.render({ canvas, viewport: renderViewport }).promise;
           if (cancelled) return;
 
-          const annotations = (await page.getAnnotations()) as ResumeAnnotation[];
+          const annotations =
+            (await page.getAnnotations()) as ResumeAnnotation[];
           for (const annotation of annotations) {
             const href = resumeHref(annotation.url ?? annotation.unsafeUrl);
-            if (annotation.subtype !== "Link" || !href || !annotation.rect) continue;
-            const [x1, y1] = cssViewport.convertToViewportPoint(annotation.rect[0], annotation.rect[1]);
-            const [x2, y2] = cssViewport.convertToViewportPoint(annotation.rect[2], annotation.rect[3]);
+            if (annotation.subtype !== "Link" || !href || !annotation.rect)
+              continue;
+            const [x1, y1] = cssViewport.convertToViewportPoint(
+              annotation.rect[0],
+              annotation.rect[1],
+            );
+            const [x2, y2] = cssViewport.convertToViewportPoint(
+              annotation.rect[2],
+              annotation.rect[3],
+            );
             const left = Math.min(x1, x2);
             const top = Math.min(y1, y2);
             const link = document.createElement("a");
@@ -144,7 +160,9 @@ function ResumeDocument({ active }: { active: boolean }) {
 
   return (
     <div className="resume-sheet">
-      {status === "loading" ? <p className="resume-status">Loading resume…</p> : null}
+      {status === "loading" ? (
+        <p className="resume-status">Loading resume…</p>
+      ) : null}
       {status === "error" ? (
         <p className="resume-status">
           The resume could not be drawn here.{" "}
@@ -206,7 +224,11 @@ export function ResumeProvider({ children }: { children: ReactNode }) {
   return (
     <ResumeContext.Provider value={{ openResume }}>
       {children}
-      <dialog ref={dialogRef} className="resume-dialog" aria-labelledby={titleId}>
+      <dialog
+        ref={dialogRef}
+        className="resume-dialog"
+        aria-labelledby={titleId}
+      >
         <div className="resume-dialog-bar">
           <h1 id={titleId}>Resume</h1>
           <div className="resume-dialog-actions">
