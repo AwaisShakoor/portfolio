@@ -12,6 +12,7 @@ export const site = {
   linkedin: "https://www.linkedin.com/in/awais-shakoor4b3947141/",
   github: "https://github.com/AwaisShakoor",
   resumePath: "/Muhammad_Awais_Resume.pdf",
+  resumeDownloadName: "Muhammad Awais.pdf",
 } as const;
 
 export const navItems = [
@@ -81,11 +82,11 @@ export const skillGroups = [
     id: "tools",
     index: "04",
     title: "Tools",
-    heading: "Git, delivery tracking, and Vercel",
+    heading: "Git, API docs, delivery tracking, and Vercel",
     blurb:
-      "Version control, delivery tracking, and deploys for the apps already in use.",
+      "Version control, Swagger API docs, delivery tracking, and deploys for the apps already in use.",
     usedOn: "BidSphere and ArcturusPro",
-    items: ["Git", "GitHub", "Jira", "ClickUp", "Vercel"],
+    items: ["Git", "GitHub", "Jira", "ClickUp", "Swagger", "Vercel"],
   },
 ] as const;
 

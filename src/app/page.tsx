@@ -16,6 +16,7 @@ import {
 } from "lucide-react";
 import { GithubIcon, LinkedinIcon } from "@/components/BrandIcons";
 import { HorizontalProjects } from "@/components/HorizontalProjects";
+import { HeroSummary } from "@/components/HeroSummary";
 import { Nav } from "@/components/Nav";
 import { ResumeOpenButton, ResumeProvider } from "@/components/ResumeViewer";
 import { SkillBoard } from "@/components/SkillBoard";
@@ -32,7 +33,7 @@ export default function Home() {
             <h1>
               {site.role}. <em>web apps and APIs.</em>
             </h1>
-            <p>{site.summary}</p>
+            <HeroSummary />
             <div className="hero-actions">
               <a className="btn btn-dark" href="#projects">
                 Explore my work
@@ -54,6 +55,9 @@ export default function Home() {
         </section>
 
         <section id="about" className="section">
+          <p className="section-index">
+            <span>About</span>
+          </p>
           <h2>
             Two years of shipping <em>usable products.</em>
           </h2>
@@ -98,6 +102,9 @@ export default function Home() {
         </section>
 
         <section id="skills" className="section section-alt">
+          <p className="section-index">
+            <span>Skills</span>
+          </p>
           <h2>
             A full-stack toolkit, <em>used on real apps.</em>
           </h2>
@@ -107,6 +114,9 @@ export default function Home() {
         <HorizontalProjects />
 
         <section id="experience" className="section">
+          <p className="section-index">
+            <span>Experience</span>
+          </p>
           <h2>
             Experience that stays <em>hands-on.</em>
           </h2>
@@ -143,6 +153,9 @@ export default function Home() {
         </section>
 
         <section id="contact" className="section section-alt">
+          <p className="section-index">
+            <span>Contact</span>
+          </p>
           <h2>
             Start a conversation <em>from here.</em>
           </h2>

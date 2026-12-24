@@ -121,6 +121,9 @@ export function HorizontalProjects() {
       <section ref={sectionRef} className="projects-pin">
         <div ref={trackRef} className="projects-track">
           <div className="projects-intro">
+            <p className="section-index">
+              <span>Projects</span>
+            </p>
             <h2>
               Work in <em>production.</em>
             </h2>

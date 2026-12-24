@@ -148,7 +148,7 @@ function ResumeDocument({ active }: { active: boolean }) {
       {status === "error" ? (
         <p className="resume-status">
           The resume could not be drawn here.{" "}
-          <a href={site.resumePath} download="Muhammad_Awais_Resume.pdf">
+          <a href={site.resumePath} download={site.resumeDownloadName}>
             Download the PDF
           </a>
           .
@@ -213,7 +213,7 @@ export function ResumeProvider({ children }: { children: ReactNode }) {
             <a
               className="btn btn-dark"
               href={site.resumePath}
-              download="Muhammad_Awais_Resume.pdf"
+              download={site.resumeDownloadName}
             >
               <Download size={16} />
               Download
